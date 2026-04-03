@@ -1,0 +1,46 @@
+# Student Management System
+
+ Tech Stack
+- Java
+- Spring Boot
+- MySQL
+- JPA / Hibernate
+
+Features
+- Add Student
+- Get All Students
+- Update Student
+- Delete Student
+- Exception Handling
+
+API Endpoints
+
+POST /students
+Add new student
+
+GET /students
+Get all students
+
+ PUT /student/{id}
+Update student
+
+ DELETE /student/{id}
+Delete student
+
+ Tools Used
+- Postman
+- MySQL Workbench
+
+Project Structure
+Controller → Service → Repository → Database
+
+
+ Sample Response
+
+{
+  "message": "Student added successfully",
+  "data": {
+    "id": 1,
+    "name": "Harsha"
+  }
+}
